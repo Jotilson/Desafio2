@@ -1,0 +1,131 @@
+@charset "UTF-8";
+@font-face {
+    font-family:'Lob' ;
+    src: url('../fontes/Lobster-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family:'Regular' ;
+    src: url('../fontes/Sriracha-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Bebas';
+    src: url('../fontes/BebasNeue-Regular.ttf') format('truetype');
+}
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+:root{
+    --cor1: #D437DB;
+    --cor2: #DC4F98;
+    --cor3: #BD6BDC;
+    --cor4: #DB8FB4;
+   
+}
+header{
+    background-image: linear-gradient(to bottom, rgb(209, 7, 209),rgb(146, 3, 146));
+    height: 130px;
+}
+header p,h1{
+ color: white;
+ text-align: center;
+}
+h1{
+    padding-top:18px;
+    font-variant: small-caps;
+    font-size: 5.5vw;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+}
+ header p{
+    padding-top: 15px;
+    line-height: 0px;
+    padding-bottom: 0px;
+    font-family: 'Lob';
+ }
+ header a{
+    color: rgba(255, 255, 255, 0.793);
+    text-decoration: none;
+    
+ }
+body{
+    background-image: linear-gradient(to bottom,var(--cor4),var(--cor3));
+}
+main{
+    min-width:124px ;
+    max-width: 1130px;
+    background-color: white;
+    margin: auto;
+    padding: 25px;
+    border-bottom-left-radius: 5px;
+      border-bottom-right-radius: 5px;
+      box-shadow: 2px 2px 4px black;
+    
+}
+div{
+    margin-bottom: 20px;
+}
+
+ main p{
+    text-align: justify;
+    padding-bottom: 30px;
+    
+    font-family: 'Regular';
+    font-size: 2.5vw;
+}
+ .imagem{
+    background-color: lightgray;
+ }
+ .simples{
+    background-color: rgba(237, 235, 235, 0.194);
+ }
+#q2{
+  background-image: url('../imagens/background001.jpg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+box-shadow: inset 2px 2px 4px black;
+ padding: 10px
+}
+.teste{
+    background-color: rgba(211, 211, 211, 0.537);
+    display: inline-block;
+   padding: 5px;
+   width: 50%;
+   margin-left: 5px;
+   
+}
+#q21{
+    background-image: url('../imagens/background002.jpg');
+    background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  box-shadow: inset 2px 2px 4px black;
+ padding: 10px
+}
+
+
+
+
+
+
+footer{
+    background-color: purple ;
+     
+    padding: 5px;
+}
+footer p{
+    text-align: center;
+    color: white;
+     padding-bottom: 0px;
+      font-family: 'Regular';
+}
+footer p a{
+color: white;
+text-decoration: none;
+}
